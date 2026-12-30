@@ -543,12 +543,7 @@ with tab_live:
             dd = ms.get("dd_pct", 0.0)
             dd_cls = "pos" if dd <= -10 else ("warn" if dd <= -5 else "muted")
             v_cls = "pos" if r["cur"] < v60 else "neg"
-            vwap_html = f"""
-            <div class="dc-stat-bar">
-              <span>시장평단 20일 <b>{v20:,.0f}</b> · 60일 <b class="{v_cls}">{v60:,.0f}</b></span>
-              <span>52주 고점대비 <b class="{dd_cls}">{dd:+.1f}%</b></span>
-            </div>
-            """
+            vwap_html = f'<div class="dc-stat-bar"><span>시장평단 20일 <b>{v20:,.0f}</b> · 60일 <b class="{v_cls}">{v60:,.0f}</b></span><span>52주 고점대비 <b class="{dd_cls}">{dd:+.1f}%</b></span></div>'
 
         rp_cls = "pos" if r["pnl"] > 0 else ("neg" if r["pnl"] < 0 else "")
         st.markdown(f"""
