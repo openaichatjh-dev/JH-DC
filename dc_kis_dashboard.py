@@ -485,7 +485,7 @@ with tab_live:
           </div>
           <div class="dc-card-grid">
             <div><span class="dc-sub-l">iNAV / 괴리율</span><span class="dc-sub-v">{nav_str} · <span class="{disp_cls}">{disp_str}</span></span></div>
-            <div><span class="dc-sub-l">내 보유 / 수익률</span><span class="dc-sub-v">{r['qty']:,} · <span class="{rp_cls}">{r['ret']:+.1f}%</span></span></div>
+            <div><span class="dc-sub-l">내 보유 / 수익률</span><span class="dc-sub-v">{it['qty']:,} · <span class="{rp_cls}">{r['ret']:+.1f}%</span></span></div>
             <div style="text-align:right;"><span class="dc-sub-l">비중 (목표 {it['target_pct']:.0f}%)</span><span class="dc-sub-v">{r['weight']:.1f}%</span></div>
           </div>
         </div>
